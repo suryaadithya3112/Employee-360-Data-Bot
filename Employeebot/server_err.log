@@ -1,0 +1,131 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\surya.yadala\\OneDrive - Acuvate Software Private Limited\\Desktop\\Employeebot']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [17700] using WatchFiles
+2026-07-02 12:35:21,465  INFO      neo4j_service  Connected to Neo4j successfully
+2026-07-02 12:35:21,875  INFO      llm_service  LLMService initialised with deployment 'gpt-4.1-mini'
+INFO:     Started server process [22208]
+INFO:     Waiting for application startup.
+2026-07-02 12:35:21,884  INFO      api  Employee Information Bot API starting up
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'nlu_pipeline.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-07-02 12:41:35,037  INFO      api  Shutting down — releasing Neo4j connection pool
+2026-07-02 12:41:35,039  INFO      neo4j_service  Neo4j connection closed
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22208]
+WARNING:  WatchFiles detected changes in 'nlu_pipeline.py'. Reloading...
+2026-07-02 12:41:38,982  INFO      neo4j_service  Connected to Neo4j successfully
+2026-07-02 12:41:39,363  INFO      llm_service  LLMService initialised with deployment 'gpt-4.1-mini'
+INFO:     Started server process [13296]
+INFO:     Waiting for application startup.
+2026-07-02 12:41:39,370  INFO      api  Employee Information Bot API starting up
+INFO:     Application startup complete.
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 132, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+Exception ignored while calling deallocator <function Bolt.__del__ at 0x000001F4107F9DD0>:
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\neo4j\_sync\io\_bolt.py", line 200, in __del__
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\coroutines.py", line 21, in iscoroutinefunction
+ImportError: sys.meta_path is None, Python is likely shutting down
+Exception ignored while calling deallocator <function Bolt.__del__ at 0x000001F4107F9DD0>:
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\neo4j\_sync\io\_bolt.py", line 200, in __del__
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\coroutines.py", line 21, in iscoroutinefunction
+ImportError: sys.meta_path is None, Python is likely shutting down
+2026-07-02 12:41:42,810  INFO      neo4j_service  Connected to Neo4j successfully
+2026-07-02 12:41:43,188  INFO      llm_service  LLMService initialised with deployment 'gpt-4.1-mini'
+INFO:     Started server process [2132]
+INFO:     Waiting for application startup.
+2026-07-02 12:41:43,199  INFO      api  Employee Information Bot API starting up
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'nlu_pipeline.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-07-02 12:49:55,625  INFO      api  Shutting down — releasing Neo4j connection pool
+2026-07-02 12:49:55,626  INFO      neo4j_service  Neo4j connection closed
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2132]
+WARNING:  WatchFiles detected changes in 'nlu_pipeline.py'. Reloading...
+2026-07-02 12:49:59,770  INFO      neo4j_service  Connected to Neo4j successfully
+2026-07-02 12:50:00,148  INFO      llm_service  LLMService initialised with deployment 'gpt-4.1-mini'
+INFO:     Started server process [21732]
+INFO:     Waiting for application startup.
+2026-07-02 12:50:00,155  INFO      api  Employee Information Bot API starting up
+INFO:     Application startup complete.
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py", line 132, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+Exception ignored while calling deallocator <function Bolt.__del__ at 0x00000286773C9DD0>:
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\neo4j\_sync\io\_bolt.py", line 200, in __del__
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\coroutines.py", line 21, in iscoroutinefunction
+ImportError: sys.meta_path is None, Python is likely shutting down
+Exception ignored while calling deallocator <function Bolt.__del__ at 0x00000286773C9DD0>:
+Traceback (most recent call last):
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\site-packages\neo4j\_sync\io\_bolt.py", line 200, in __del__
+  File "C:\Users\surya.yadala\AppData\Local\Programs\Python\Python314\Lib\asyncio\coroutines.py", line 21, in iscoroutinefunction
+ImportError: sys.meta_path is None, Python is likely shutting down
+2026-07-02 12:50:03,746  INFO      neo4j_service  Connected to Neo4j successfully
+2026-07-02 12:50:04,183  INFO      llm_service  LLMService initialised with deployment 'gpt-4.1-mini'
+INFO:     Started server process [22672]
+INFO:     Waiting for application startup.
+2026-07-02 12:50:04,190  INFO      api  Employee Information Bot API starting up
+INFO:     Application startup complete.
